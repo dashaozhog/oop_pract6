@@ -1,4 +1,5 @@
 public class Program {
+
     public static void main(String[] args){
     Matrix mtrx1 = new Matrix();
     mtrx1.fill();
